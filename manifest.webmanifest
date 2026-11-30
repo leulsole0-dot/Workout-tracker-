@@ -1,0 +1,10 @@
+{
+  "name": "6-Day Arnold Split Workout Tracker",
+  "short_name": "Workout Tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
